@@ -1,0 +1,6 @@
+{
+  "name": "GoalTracker Android Client",
+  "description": "An interactive Android emulator, local Room SQL queue simulator, and modular Kotlin Jetpack Compose code-generation studio for the GoalTracker Flask backend.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
